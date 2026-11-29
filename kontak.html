@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak — Honda Sentral Motor | Nurul Hikmah</title>
+  <meta name="description" content="Hubungi Honda Sentral Motor untuk tanya harga, booking servis, dan test ride.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">H</span>Honda Sentral Motor</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Buka menu">
+    <label for="menu-toggle" class="hamburger" aria-hidden="true"><span></span></label>
+    <nav class="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="subheader">
+      <a href="#form">Kirim pesan</a>
+      <a href="#layanan">Daftar layanan</a>
+      <a href="#lokasi">Lokasi</a>
+    </div>
+
+    <div class="judul-halaman">
+      <h1>Hubungi kami</h1>
+      <p>Tanya harga motor, booking servis, atau jadwalkan test ride. Kami membalas dalam satu hari kerja.</p>
+    </div>
+
+    <section class="section" id="form">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Form kontak</legend>
+
+          <div class="field">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+          </div>
+
+          <div class="field">
+            <label for="subjek">Subjek</label>
+            <select id="subjek" name="subjek">
+              <option value="harga">Tanya harga motor</option>
+              <option value="servis">Booking servis</option>
+              <option value="testride">Jadwal test ride</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini"></textarea>
+          </div>
+
+          <div class="aksi">
+            <button type="submit" class="btn">Kirim pesan</button>
+            <button type="reset" class="btn btn-garis">Hapus isian</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="section" id="layanan">
+      <h2>Daftar layanan</h2>
+      <div class="tabel-wrap">
+        <table>
+          <caption>Layanan bengkel Honda Sentral Motor</caption>
+          <thead>
+            <tr>
+              <th scope="col">Layanan</th>
+              <th scope="col">Harga</th>
+              <th scope="col">Durasi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Servis berkala</td><td>Rp 65.000</td><td>45 menit</td></tr>
+            <tr><td>Ganti oli mesin</td><td>Rp 55.000</td><td>20 menit</td></tr>
+            <tr><td>Servis CVT skuter</td><td>Rp 180.000</td><td>90 menit</td></tr>
+            <tr><td>Tune up lengkap</td><td>Rp 120.000</td><td>60 menit</td></tr>
+            <tr><td class="catatan" colspan="3">Harga belum termasuk suku cadang dan bersifat ilustrasi.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="lokasi">
+      <h2>Lokasi</h2>
+      <iframe class="peta" title="Peta lokasi Honda Sentral Motor di Banjarmasin"
+        src="https://www.google.com/maps?q=Banjarmasin&amp;output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <time datetime="2026">2026</time> Honda Sentral Motor</p>
+    <p>Nurul Hikmah — 2510010437 — 3A NONREG BJB</p>
+    <p>Situs latihan untuk tugas kuliah, bukan situs resmi Honda. Foto unit: PT Astra Honda Motor.</p>
+  </footer>
+
+</body>
+</html>
